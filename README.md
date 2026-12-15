@@ -7,8 +7,8 @@ This branch contains the tool that generates the database.
 
 ## Status
 
-The Global Time Zone Database was last generated at 2026-12-14T04:26:25.744705856Z.
-It is up to date with commit 303d160412076b282a7c4f563cec3d787f96068d from the IANA Time Zone database.
+The Global Time Zone Database was last generated at 2026-12-15T10:52:43.772079847Z.
+It is up to date with commit 77306d76008734b4e19c00eb990bef54c599b10c from the IANA Time Zone database.
 
 
 ## Rationale
